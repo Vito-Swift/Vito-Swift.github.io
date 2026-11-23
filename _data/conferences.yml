@@ -1,25 +1,402 @@
 - name: SIGCOMM
-  year: 2026
-  date: August 17 - 21, 2026
-  description: ACM SIGCOMM 2026 (40th edition) conference on applications, technologies,
-    architectures, and protocols for computer communication.
-  link: https://conferences.sigcomm.org/sigcomm/2026/
+  year: 2027
+  description: ACM SIGCOMM Conference (ACM International Conference on Applications,
+    Technologies, Architectures, and Protocols for Computer Communication).
+  link: https://conferences.sigcomm.org/sigcomm/2027/cfp/
+  comment: Official SIGCOMM 2027 CFP page does not list the main-conference full-paper
+    submission deadline on the CFP page.
   type: networking
   tags:
   - networking
-  deadline: 2026-02-07 07:59
+- name: SIGCOMM
+  year: 2026
+  date: August 17 - 21, 2026
+  description: ACM SIGCOMM is the flagship annual conference of the ACM Special Interest
+    Group on Data Communication (SIGCOMM).
+  link: https://conferences.sigcomm.org/sigcomm/2026/cfp/
+  type: networking
+  tags:
+  - networking
+  deadline: 2026-02-06 11:59
   timezone: Etc/GMT+8
-  place: Denver, CO, USA
+  place: Denver, Colorado, USA
 - name: SIGCOMM
   year: 2025
   date: September 8 - 11, 2025
-  description: ACM SIGCOMM 2025 (39th edition) conference on applications, technologies,
-    architectures, and protocols for computer communication.
-  link: https://conferences.sigcomm.org/sigcomm/2025/
-  comment: Deadline time assumed 23:59 UTC as stated on CFP.
+  description: ACM SIGCOMM is the flagship annual conference of the ACM Special Interest
+    Group on Data Communication (SIGCOMM).
+  link: https://conferences.sigcomm.org/sigcomm/2025/cfp/
+  comment: Time assumed from CFP (23:59 UTC) then converted.
   type: networking
   tags:
   - networking
   deadline: 2025-02-01 07:59
   timezone: Etc/GMT+8
   place: Coimbra, Portugal
+- name: MobiCom
+  year: 2027
+  description: The Annual International Conference on Mobile Computing and Networking
+    (ACM MobiCom).
+  link: https://www.sigmobile.org/mobicom/2027/
+  comment: Multiple deadlines (multi-cycle) on official page.
+  type: networking
+  tags:
+  - networking
+  deadline:
+  - 2026-09-03 07:59
+  timezone: Etc/GMT+8
+- name: MobiCom
+  year: 2026
+  date: Oct 26-30, 2026
+  description: The 32nd Annual International Conference on Mobile Computing and Networking.
+  link: https://www.sigmobile.org/mobicom/2026/
+  comment: Multiple deadlines (Summer and Winter cycles) exist; using the listed Paper
+    Submission deadlines from the official site.
+  type: networking
+  tags:
+  - networking
+  deadline:
+  - 2025-09-04 07:59
+  - 2026-03-14 07:59
+  timezone: Etc/GMT+8
+  place: Austin, Texas, USA
+- name: MobiSys
+  year: 2027
+  description: ACM International Conference on Mobile Systems, Applications, and Services
+    (MobiSys).
+  link: https://www.sigmobile.org/mobisys/2027/call_for_papers/
+  comment: Deadline not found on official CFP page excerpt (only camera-ready shown
+    in snippet); deadline not found on official pages.
+  type: others
+  tags:
+  - others
+- name: MobiSys
+  year: 2026
+  description: ACM International Conference on Mobile Systems, Applications, and Services
+    (MobiSys).
+  link: https://www.sigmobile.org/mobisys/2026/call_for_papers/
+  type: others
+  tags:
+  - others
+  deadline: 2025-12-06 07:59
+  timezone: Etc/GMT+8
+- name: MobiSys
+  year: 2025
+  description: The 23rd ACM International Conference on Mobile Systems, Applications,
+    and Services (MobiSys 2025).
+  link: https://www.sigmobile.org/mobisys/2025/index.html
+  type: others
+  tags:
+  - others
+  deadline: 2024-12-10 07:59
+  timezone: Etc/GMT+8
+- name: SenSys
+  year: 2027
+  description: ACM/IEEE Conference on Embedded Artificial Intelligence and Sensing
+    Systems (SenSys).
+  link: https://sensys.acm.org/2027/
+  comment: Multiple full-paper deadlines (1st and 2nd) are listed on the official
+    site.
+  type: others
+  tags:
+  - others
+  deadline:
+  - 2026-06-06 07:59
+  - 2026-11-06 07:59
+  timezone: Etc/GMT+8
+- name: SenSys
+  year: 2026
+  description: ACM SenSys (Conference on Embedded Networked Sensor Systems).
+  link: https://sensys.acm.org/2026/cfp.html
+  comment: Main-conference full-paper deadline not found in the accessible portion
+    of the official CFP page; deadline not found on official pages.
+  type: others
+  tags:
+  - others
+- name: SenSys
+  year: 2025
+  description: Conference on Embedded Networked Sensor Systems (SenSys 2025), co-located
+    with CPS-IoT Week 2025.
+  link: https://sensys.acm.org/2025/cfp.html
+  type: others
+  tags:
+  - others
+  deadline: 2024-11-15 07:59
+  timezone: Etc/GMT+8
+- name: NSDI
+  year: 2027
+  date: May 11–13, 2027
+  description: USENIX Symposium on Networked Systems Design and Implementation (NSDI).
+  link: https://www.usenix.org/conference/nsdi27/call-for-papers
+  comment: Multiple deadlines (Spring and Fall) per official CFP.
+  type: networking
+  tags:
+  - networking
+  deadline:
+  - 2026-04-24 11:59
+  - 2026-09-18 11:59
+  timezone: Etc/GMT+8
+  place: Providence, RI, USA
+- name: NSDI
+  year: 2026
+  description: USENIX Symposium on Networked Systems Design and Implementation (NSDI).
+  link: https://www.usenix.org/conference/nsdi26/call-for-papers
+  comment: Multiple deadlines (Spring and Fall) per official CFP.
+  type: networking
+  tags:
+  - networking
+  deadline:
+  - 2025-04-26 14:59
+  - 2025-09-19 14:59
+  timezone: Etc/GMT+8
+- name: NSDI
+  year: 2025
+  description: USENIX Symposium on Networked Systems Design and Implementation (NSDI).
+  link: https://www.usenix.org/conference/nsdi25/call-for-papers
+  comment: Only one submission deadline shown on this official CFP page.
+  type: networking
+  tags:
+  - networking
+  deadline: 2024-05-08 11:59
+  timezone: Etc/GMT+8
+- name: OSDI
+  year: 2027
+  date: July 7–9, 2027
+  description: USENIX Symposium on Operating Systems Design and Implementation (OSDI).
+  link: https://www.usenix.org/sites/default/files/osdi27_cfp_111826.pdf
+  comment: Deadline time given as EST/UTC in CFP; converted to Etc/GMT+8.
+  type: others
+  tags:
+  - others
+  deadline: 2026-12-09 06:59
+  timezone: Etc/GMT+8
+  place: Baltimore, MD, USA
+- name: OSDI
+  year: 2026
+  date: July 13–15, 2026
+  description: USENIX Symposium on Operating Systems Design and Implementation (OSDI).
+  link: https://www.usenix.org/conference/osdi26/call-for-papers
+  comment: Deadline time given as EST/UTC in CFP; converted to Etc/GMT+8.
+  type: others
+  tags:
+  - others
+  deadline: 2025-12-12 06:59
+  timezone: Etc/GMT+8
+  place: Seattle, WA, USA
+- name: SOSP
+  year: 2027
+  description: ACM Symposium on Operating Systems Principles (SOSP).
+  comment: No official SOSP 2027 CFP with full-paper submission deadline found in
+    sources used.
+  type: others
+  tags:
+  - others
+- name: SOSP
+  year: 2026
+  description: The ACM Symposium on Operating Systems Principles (SOSP) seeks to present
+    innovative and exciting research related to computer systems software.
+  link: https://sigops.org/s/conferences/sosp/2026/cfp.html
+  type: others
+  tags:
+  - others
+  deadline: 2026-04-02 07:59
+  timezone: Etc/GMT+8
+- name: ASPLOS
+  year: 2027
+  description: International Conference on Architectural Support for Programming Languages
+    and Operating Systems (ASPLOS).
+  link: https://www.asplos-conference.org/asplos2027/cfp/
+  comment: Multiple deadlines (April and September cycles); converted from AoE to
+    Etc/GMT+8.
+  type: architecture
+  tags:
+  - architecture
+  deadline:
+  - 2026-04-16 07:59
+  - 2026-09-10 07:59
+  timezone: Etc/GMT+8
+- name: ASPLOS
+  year: 2026
+  description: International Conference on Architectural Support for Programming Languages
+    and Operating Systems (ASPLOS).
+  link: https://www.asplos-conference.org/asplos2026/cfp/index.html
+  comment: Multiple deadlines exist for 2026 (spring and summer cycles); only one
+    deadline captured from official page snippet.
+  type: architecture
+  tags:
+  - architecture
+  deadline: 2025-03-13 07:59
+  timezone: Etc/GMT+8
+- name: EuroSys
+  year: 2027
+  description: European Conference on Computer Systems (EuroSys).
+  link: https://2027.eurosys.org/cfp
+  comment: Official CFP page excerpt does not show explicit paper submission deadline
+    lines; deadline not found on official pages.
+  type: others
+  tags:
+  - others
+- name: EuroSys
+  year: 2026
+  description: European Conference on Computer Systems (EuroSys).
+  link: https://2026.eurosys.org/cfp.html
+  comment: Paper submission deadline not found in accessible excerpt of official CFP
+    page; deadline not found on official pages.
+  type: others
+  tags:
+  - others
+- name: EuroSys
+  year: 2025
+  description: The European Conference on Computer Systems (EuroSys) is a premier
+    international forum for presenting computer systems research.
+  link: https://2025.eurosys.org/cfp.html
+  comment: Paper submission deadline lines not captured in the excerpt; deadline not
+    found on official pages.
+  type: others
+  tags:
+  - others
+- name: Sigmetrics
+  year: 2027
+  description: ACM SIGMETRICS (papers published in POMACS and presented at the SIGMETRICS
+    conference).
+  link: https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html
+  comment: Multiple deadlines (Summer/Fall/Winter); converted from AoE to Etc/GMT+8.
+  type: networking
+  tags:
+  - networking
+  deadline:
+  - 2026-07-11 07:59
+  - 2026-10-10 07:59
+  - 2027-01-12 07:59
+  timezone: Etc/GMT+8
+- name: Sigmetrics
+  year: 2026
+  description: ACM SIGMETRICS (papers published in POMACS and presented at the SIGMETRICS
+    conference).
+  link: https://sigmetrics.org/sigmetrics2026/call_for_papers.html
+  comment: Multiple deadlines may exist for SIGMETRICS 2026; only one paper submission
+    date captured from official page snippet.
+  type: networking
+  tags:
+  - networking
+  deadline: 2026-01-14 07:59
+  timezone: Etc/GMT+8
+- name: Sigmetrics
+  year: 2025
+  description: ACM SIGMETRICS (papers published in POMACS and presented at the SIGMETRICS
+    conference).
+  link: https://sigmetrics.org/sigmetrics2025/call_for_papers.html
+  comment: Main paper submission deadline not found in accessible snippet of the official
+    CFP page; deadline not found on official pages.
+  type: networking
+  tags:
+  - networking
+- name: CCS
+  year: 2027
+  description: ACM Conference on Computer and Communications Security (CCS).
+  comment: Official CCS 2027 CFP with full-paper submission deadline not found; do
+    not invent future edition deadlines.
+  type: security
+  tags:
+  - security
+- name: CCS
+  year: 2026
+  description: ACM Conference on Computer and Communications Security (CCS).
+  link: https://github.com/ACM-CCS-2026/CfP/blob/main/cfp.md
+  comment: Multiple deadlines (Cycle A and Cycle B); times not specified on the CFP
+    page so assumed 23:59 UTC then converted (time assumed).
+  type: security
+  tags:
+  - security
+  deadline:
+  - 2026-01-15 07:59
+  - 2026-04-30 07:59
+  timezone: Etc/GMT+8
+- name: CCS
+  year: 2025
+  description: ACM Conference on Computer and Communications Security (CCS).
+  link: https://sigsac.hosting.acm.org/ccs/CCS2025/call-for-papers/
+  comment: Multiple deadlines (Cycle A and Cycle B); times not specified on the CFP
+    page so assumed 23:59 UTC then converted (time assumed).
+  type: security
+  tags:
+  - security
+  deadline:
+  - 2025-01-10 07:59
+  - 2025-04-15 07:59
+  timezone: Etc/GMT+8
+- name: IEEE S&P
+  year: 2027
+  description: IEEE Symposium on Security and Privacy (S&P, Oakland).
+  link: https://sp2027.ieee-security.org/cfpapers.html
+  comment: Multiple deadlines (first and second) per official CFP; converted from
+    AoE (UTC-12) to Etc/GMT+8.
+  type: security
+  tags:
+  - security
+  deadline:
+  - 2026-06-12 19:59
+  - 2026-11-18 19:59
+  timezone: Etc/GMT+8
+- name: IEEE S&P
+  year: 2026
+  description: IEEE Symposium on Security and Privacy (S&P, Oakland).
+  comment: Official IEEE S&P 2026 CFP page with submission deadline not found in sources
+    used; deadline not found on official pages.
+  type: security
+  tags:
+  - security
+- name: NDSS
+  year: 2027
+  description: Network and Distributed System Security (NDSS) Symposium.
+  link: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
+  comment: Multiple deadlines (Summer and Fall cycles) per official CFP; converted
+    from AoE (UTC-12) to Etc/GMT+8.
+  type: security
+  tags:
+  - security
+  deadline:
+  - 2026-05-07 19:59
+  - 2026-08-20 19:59
+  timezone: Etc/GMT+8
+- name: NDSS
+  year: 2026
+  description: Network and Distributed System Security (NDSS) Symposium.
+  comment: Official NDSS 2026 CFP page with paper submission deadlines not found in
+    sources used; deadline not found on official pages.
+  type: security
+  tags:
+  - security
+- name: USENIX Security
+  year: 2027
+  date: August 11–13, 2027
+  description: USENIX Security Symposium.
+  link: https://www.usenix.org/conference/usenixsecurity27/call-for-papers
+  comment: Main paper submission deadline taken from official CFP; time-of-day not
+    in snippet so assumed 23:59 AoE then converted (time assumed).
+  type: security
+  tags:
+  - security
+  deadline: 2027-01-27 07:59
+  timezone: Etc/GMT+8
+  place: Denver, CO, USA
+- name: USENIX Security
+  year: 2026
+  description: USENIX Security Symposium.
+  link: https://www.usenix.org/conference/usenixsecurity26/call-for-papers
+  comment: Deadline explicitly includes 11:59 pm AoE on official CFP; converted.
+  type: security
+  tags:
+  - security
+  deadline: 2025-08-27 07:59
+  timezone: Etc/GMT+8
+- name: USENIX Security
+  year: 2025
+  description: USENIX Security Symposium.
+  link: https://www.usenix.org/conference/usenixsecurity25/call-for-papers
+  comment: Time-of-day not in snippet so assumed 23:59 AoE then converted (time assumed).
+  type: security
+  tags:
+  - security
+  deadline: 2024-09-05 07:59
+  timezone: Etc/GMT+8
